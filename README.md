@@ -298,8 +298,8 @@
 │   ├── (UTM) Mathematical Analysis An Introduction - Andrew Browder (1996).pdf
 │   ├── (UTM) Real Mathematical Analysis (2ed) - Charles Chapman Pugh (2015).pdf
 │   ├── (UTM) The Real Numbers An Introduction to Set Theory and Analysis - John Stillwell (2013).pdf
-│   ├── (UTM) Undergraduate Analysis (2ed) - Serge Lang (1997), compressed.pdf
 │   ├── (UTM) Undergraduate Analysis (2ed) - Serge Lang (1997).pdf
+│   ├── (UTM) Undergraduate Analysis (2ed) - Serge Lang (1997).pdf.zip
 │   ├── (UTM) Understanding Analysis (2ed) Solution Manual.pdf
 │   ├── (UTM) Understanding Analysis (2ed) - Stephen Abbott (2015).pdf
 │   ├── (UTX) Analysis I Convergence, Elementary Functions - Roger Godement (2004).pdf
